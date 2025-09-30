@@ -33,62 +33,6 @@ This project simulates realistic Indian traffic intersections using SUMO (Simula
 - **Export Results**: Download simulation data and reports
 - **Performance Comparison**: Compare Fixed vs Smart vs DQN control methods
 
-## 📁 Enhanced Project Structure
-
-```
-📦 SIH Traffic Management System
-├── 🚀 main.py                           # Main launcher application
-├── 📋 requirements.txt                  # Python dependencies
-├── 📖 README.md                         # This comprehensive guide
-│
-├── 📁 dashboard/                        # Interactive dashboards
-│   ├── 🔴 live_traffic_dashboard.py    # Real-time monitoring
-│   ├── 📊 sumo_dashboard.py            # Analysis dashboard
-│   └── 🧠 smart_traffic_dashboard.py   # Smart adaptive control
-│
-├── 📁 Ai_traffic_cycle/                 # AI/DQN Implementation
-│   ├── 🧠 smart_traffic_controller.py  # Smart adaptive controller
-│   ├── 🤖 traffic_dqn_environment.py   # DQN gym environment
-│   ├── 🧮 dqn_agent.py                 # Deep Q-Network agent
-│   ├── 🧪 test_environment.py          # Environment testing
-│   └── 📊 dqn_training.py              # Training scripts
-│
-├── 📁 ai_management/                    # Advanced AI system
-│   ├── 📁 controllers/                 # AI controllers
-│   ├── 📁 models/                      # Trained models
-│   ├── 📁 dashboard/                   # AI management interface
-│   └── 📁 utils/                       # Utilities and helpers
-│
-├── 📁 data/                            # Traffic data
-│   └── 📊 vehicles.csv                 # Vehicle configuration data
-│
-├── 📁 scripts/                         # Data generation utilities
-│   ├── 🔄 generate_csv_to_sumo_sorted.py    # CSV to SUMO converter
-│   ├── 🚗 generate_single_vehicle.py        # Single vehicle tester
-│   └── 📁 create_directories.py             # Directory setup
-│
-└── 📁 sumo_intersection/               # SUMO simulation files
-    ├── 📁 cfg/                         # Configuration files
-    │   ├── 📊 csv_vehicles.sumocfg     # CSV-based simulation
-    │   ├── 🔧 simulation.sumocfg       # Standard simulation
-    │   └── 🧪 pyscript.sumocfg         # Test simulation
-    │
-    ├── 📁 net/                         # Network definition
-    │   ├── 🏗️ network.net.xml         # Generated network
-    │   ├── 📍 nodes.nod.xml            # Junction nodes
-    │   ├── 🛣️ edges.edg.xml            # Road segments
-    │   ├── 🔄 connections.con.xml      # Lane connections
-    │   ├── 🚦 traffic_lights.tll.xml   # Signal timing
-    │   └── ⚙️ network.netccfg          # Network config
-    │
-    ├── 📁 routes/                      # Traffic scenarios
-    │   ├── 🚗 routes.rou.xml           # Standard traffic flows
-    │   ├── 📊 csv_vehicles_sorted.rou.xml # CSV-based vehicles
-    │   └── 🧪 single_vehicle_routes.rou.xml # Test scenario
-    │
-    └── 📁 output/                      # Simulation results
-        └── 📄 (generated files)
-```
 
 ## 🚀 Quick Start Guide
 
@@ -101,7 +45,7 @@ This project simulates realistic Indian traffic intersections using SUMO (Simula
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/SIH-traffic-management.git
+   git clone https://github.com/keshu-bara/Deep_Q_N-Advance-Traffic-Management.git
    cd SIH-traffic-management
    ```
 
